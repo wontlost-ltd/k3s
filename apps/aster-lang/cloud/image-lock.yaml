@@ -24,6 +24,6 @@ images:
     sourceSha: f5fdb6f56035d6a128e810c625bf81fa80bad437 # Phase 2 首个 CI PR 覆盖为真实 github.sha
     runId: "46087345899"
   - image: docker.io/wontlost/aster-cloud-migrate
-    digest: sha256:c6f5ac13ab910382f048cd1d97b368a67939e71831081be70905acec93a3598e
-    sourceSha: b2dbe5127e3a0b17657c82b08e7819280c7e6abf
-    runId: "46172870704"
+    digest: sha256:2a142471e104d7bae37bcf76eda11304c5b6a0a193fe4c3ebee3b1a5547a7e1b
+    sourceSha: 1058ef698bb295af08e6644b817e37627fd93acd
+    runId: "46184248446"
