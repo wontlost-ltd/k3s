@@ -83,4 +83,4 @@ resources:
 images:
   - name: docker.io/wontlost/aster-lsp
     newName: docker.io/wontlost/aster-lsp
-    digest: sha256:99fc406f1646269d6dc6360f9a763ded3a36819ed8d8c3a6d4f4955cca2a85e9
+    digest: sha256:cd87020957e328893d55f5a4837fcee5b9ee54f584b46fa2765347ea52d94182

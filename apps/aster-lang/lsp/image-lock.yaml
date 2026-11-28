@@ -32,6 +32,6 @@
 version: 1
 images:
   - image: docker.io/wontlost/aster-lsp
-    digest: sha256:99fc406f1646269d6dc6360f9a763ded3a36819ed8d8c3a6d4f4955cca2a85e9
-    sourceSha: 1058ef698bb295af08e6644b817e37627fd93acd
-    runId: "46184248446"
+    digest: sha256:cd87020957e328893d55f5a4837fcee5b9ee54f584b46fa2765347ea52d94182
+    sourceSha: 001e015549a52c9bfa09e9bb672248aa6e348b37
+    runId: "46193434058"
