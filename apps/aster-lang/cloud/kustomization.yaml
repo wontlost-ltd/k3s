@@ -40,4 +40,4 @@ images:
   - name: docker.io/wontlost/aster-api
     digest: sha256:20c92bf1f60842ae87e13d45451d42be9d53367e5d4860effb646e989f331956
   - name: docker.io/wontlost/aster-cloud-migrate
-    digest: sha256:2a142471e104d7bae37bcf76eda11304c5b6a0a193fe4c3ebee3b1a5547a7e1b
+    digest: sha256:b40330c717c4bde7073c69c1554b24fc07577c12e1c8a2cbc93421ece8101b45
