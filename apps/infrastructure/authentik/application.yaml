@@ -59,11 +59,22 @@ spec:
             - name: AUTHENTIK_REDIS__DB
               value: "0"
 
-        # Server configuration（单副本，缩减资源）
+        # Server configuration（双副本，分散到不同节点；单副本时一个 Pod 故障会让登录全断）
         server:
-          replicas: 1
+          replicas: 2
           pdb:
-            enabled: false
+            enabled: true
+            minAvailable: 1
+          # 硬约束：两个副本不得落在同一节点
+          topologySpreadConstraints:
+            - maxSkew: 1
+              topologyKey: kubernetes.io/hostname
+              whenUnsatisfiable: DoNotSchedule
+              labelSelector:
+                matchLabels:
+                  app.kubernetes.io/name: authentik
+                  app.kubernetes.io/instance: authentik
+                  app.kubernetes.io/component: server
           resources:
             requests:
               memory: 384Mi
